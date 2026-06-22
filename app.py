@@ -7,4 +7,4 @@ def home():
     return "<h1>Giti Post is Online 🚀</h1>"
 
 if __name__ == "__main__":
-    app.run()
+    app.run(host="0.0.0.0", port=10000)
